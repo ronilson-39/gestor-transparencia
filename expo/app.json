@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Transparência AM",
+    "slug": "p6bb960856c544665948aa8de6455593a",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "p6bb960856c544665948aa8de6455593a",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "requireFullScreen": true,
+      "bundleIdentifier": "app.p6bb960856c544665948aa8de6455593a"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "./plugins/lovable-android-min-sdk",
+      "expo-router",
+      "expo-asset",
+      "expo-status-bar",
+      "expo-web-browser",
+      "expo-image",
+      "expo-font",
+      "expo-sharing"
+    ],
+    "android": {
+      "package": "app.p6bb960856c544665948aa8de6455593a"
+    }
+  }
+}
